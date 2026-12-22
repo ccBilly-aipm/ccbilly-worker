@@ -2,7 +2,7 @@
 
 > **双角色**的本地优先（local-first）个人工作台 —— 同一内核、两套人格：**产品经理（PM）** 与 **自媒体创作者**。任务/日报/周报/知识库/应用中心之外，PM 模式给你需求池·RICE·周期燃尽·路线图·决策日志，创作者模式给你选题库·内容管道·发布日历·数据复盘·情报源。深空玻璃拟态视觉，明暗双主题，可拖拽 Widget 仪表盘，还内置 **MCP server**，可供兼容客户端与 Agent 直接驱动。
 
-[![CI](https://github.com/ccBilly-aipm/ccbilly-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/ccBilly-aipm/ccbilly-worker/actions/workflows/ci.yml) ![Next.js](https://img.shields.io/badge/Next.js-15-black) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6) ![MCP](https://img.shields.io/badge/MCP-server-a855f7) ![License](https://img.shields.io/badge/License-MIT-green) ![Data](https://img.shields.io/badge/data-Markdown--first-6ee7ff)
+[![CI](https://github.com/ccBilly-aipm/ccbilly-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/ccBilly-aipm/ccbilly-worker/actions/workflows/ci.yml) ![Next.js](https://img.shields.io/badge/Next.js-15-black) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6) ![MCP](https://img.shields.io/badge/MCP-server-a855f7) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE) ![Data](https://img.shields.io/badge/data-Markdown--first-6ee7ff)
 
 一个把「任务/需求/内容 → 自动生成日报/周报/复盘」跑成无手工拷贝闭环的个人工作台。数据不锁进数据库，而是一堆干净的 Markdown 文件，你随时能用 Obsidian 打开、用 Git 同步、粘进飞书。首次启动选个角色（PM / 创作者 / 双修），工作台就按你的角色定制模块与仪表盘布局——切换只改展示、绝不动数据。用 Next.js 15 + TypeScript 构建，`vault/` 里附带演示数据，`pnpm install && pnpm dev` 即可开跑。
 
@@ -169,6 +169,6 @@ Next.js 15（App Router）· TypeScript（strict）· Tailwind CSS · better-sql
 
 ## License
 
-[MIT](LICENSE) © Billy
+MITNC-1.0（MIT + NO CLAUDE）— 详见 [LICENSE](LICENSE)。© Billy
 
 个人工作台项目，欢迎参考与自用。Issue / PR 随缘处理。
